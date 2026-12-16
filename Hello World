@@ -1,6 +1,1 @@
-print("Hola mundo")
-nom= input("introdueix el teu nom: ")
-print("Hola ", nom)
-
-edat= input("introdueix quan vas neixer: ")
-print("Tens ", 2026 - int(edat), " anys")
+print("Hello, World!")
