@@ -5,7 +5,7 @@ entrades = int(input("Quantes entrades vols comprar, " + nom + "? "))
 preu = float(input("Quants euros costa cada entrada? "))
 total = entrades * preu
 
-if entrades > 5:
+if entrades > 4:
     print("Descompte aplicat!")
     total = total - 5
     print("El preu total amb descompte es: ", total, "€")
